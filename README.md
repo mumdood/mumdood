@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Dewan Mumdood Ahmed (Mohammed) 👋</h1>
+<h1 align="center">Hi, I'm Dewan Mumdood Ahmed 👋</h1>
 <h3 align="center">Bioinformatics researcher · Computational cancer genomics · Single-cell & spatial transcriptomics</h3>
 
 <p align="center">
@@ -12,29 +12,29 @@
 
 ### 🧬 About me
 
-- 🎓 **Master of Data Science (AI specialisation)** student at **La Trobe University**, Melbourne
-- 🔬 Researcher at the **Bioinformatics Laboratory, Department of Statistics, University of Rajshahi**, Bangladesh
-- 📄 Published in Q1 journals, including *BioData Mining* and *Briefings in Bioinformatics*
-- 👨‍🏫 I teach bioinformatics, Python, R, SPSS and research methodology
-- 🎯 Currently looking for **fully funded PhD positions** in computational biology / spatial omics
+- 🎓 **Masters of Science (Statistics)** student at **University of Rajshahi**, Rajshahi
+- 🔬 Researcher at the **Bioinformatics Laboratory, Department of Statistics and Data Science, University of Rajshahi**, Bangladesh
+- 📄 Published in Q1 journals,*BioData Mining*
+- 👨‍🏫 I teach bioinformatics, Python, R, SPSS and Research Methodology
+- 🎯 Currently looking for **fully funded PhD positions** in computational biology / spatial transcriptomics / scRNAseq
 
 ### 🔭 What I work on
 
-- **Single-cell RNA-seq**: QC, doublet detection, integration, annotation and cell–cell communication across cancer atlases (breast DCIS→IDC, lung adenocarcinoma, ccRCC, gastric)
+- **Single-cell RNA-seq**: QC, doublet detection, integration, cell annotation and cell–cell communication across cancer atlases
 - **Spatial transcriptomics**: cell2location deconvolution and spatially resolved tumour-immune niches
 - **Bulk & microarray transcriptomics**: batch correction, differential expression, PPI hub genes, TF/miRNA regulatory networks, immune deconvolution
 - **Drug discovery**: machine-learning QSAR modelling, molecular docking and ADME/T screening for candidate prioritisation
-- **Pan-cancer**: a framework combining single-cell and spatial data across six cancer types
+- **Pan-cancer**: a framework combining single-cell and spatial data across five cancer types
 
 ### 🛠️ Toolkit
 
 | Area | Tools |
 |---|---|
 | Single-cell | Scanpy, Seurat, Harmony, LIANA |
-| Spatial | cell2location, 10x Visium |
+| Spatial | cell2location, 10x Visium , 10x Xenium |
 | Bulk / microarray | limma, ComBat, xCell, GEO |
 | Networks & enrichment | Cytoscape, Enrichr, ChEA3 |
-| Drug discovery | ChEMBL-based QSAR, molecular docking, SwissADME |
+| Drug discovery | QSAR, molecular docking, ADME/T, DFT, MD Simulation |
 | Languages | Python, R, SPSS, Bash |
 
 ### 📊 GitHub stats
@@ -46,4 +46,4 @@
 
 ### 🤝 Let's connect
 
-Open to collaborations on single-cell / spatial cancer biology and to PhD opportunities. Reach me through GitHub or the contact links on my profile.
+Open to collaborations on single-cell / spatial transcriptomics and to PhD opportunities. Reach me through GitHub or the contact links on my profile.
